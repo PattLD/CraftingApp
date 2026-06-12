@@ -1,0 +1,12 @@
+{
+  "graveyard_keeper": {
+    "game_id": "graveyard_keeper",
+    "name": "Graveyard Keeper",
+    "version": "1.0.0",
+    "paths": {
+      "items": "./graveyard_keeper/items.json",
+      "blueprints": "./graveyard_keeper/blueprints.json",
+      "recipes": "./graveyard_keeper/recipes.json"
+    }
+  }
+}
