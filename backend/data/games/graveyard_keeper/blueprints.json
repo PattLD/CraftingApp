@@ -1,0 +1,86 @@
+{
+
+  "blueprints": {
+    "sawhorse": {
+      "name": "Sawhorse",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": [
+        { "item_id": "wooden_stick", "qty": 10 }
+      ]
+    },
+    "circular_saw": {
+      "name": "Circular Saw",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": [
+        { "item_id": "complex_iron_part", "qty": 10 },
+        { "item_id": "wooden_plank",      "qty": 8  },
+        { "item_id": "nails",             "qty": 4  }
+      ]
+    },
+    "carpenter_workbench": {
+      "name": "Carpenter Workbench",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": [
+        { "item_id": "flitch",           "qty": 5 },
+        { "item_id": "simple_iron_part","qty": 2 }
+      ]
+    },
+    "wooden_anvil": {
+      "name": "Wooden Anvil",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": [
+        { "item_id": "wood_billet",     "qty": 2 },
+        { "item_id": "simple_iron_part","qty": 2 }
+      ]
+    },
+    "anvil": {
+      "name": "Anvil",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": [
+        { "item_id": "iron_ingot", "qty": 4 }
+      ]
+    },
+    "anvil_2": {
+      "name": "Anvil II",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": [
+        { "item_id": "iron_ingot",  "qty": 1 },
+        { "item_id": "steel_ingot", "qty": 1 }
+      ]
+    },
+    "stone_cutter_1": {
+      "name": "Stone Cutter I",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": []
+    },
+    "stone_cutter_2": {
+      "name": "Stone Cutter II",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": []
+    },
+    "furnace": {
+      "name": "Furnace",
+      "is_built": true,
+      "location": "Workyard",
+      "build_cost": [
+        { "item_id": "flitch",           "qty": 4  },
+        { "item_id": "piece_of_stone",   "qty": 14 },
+        { "item_id": "simple_iron_part", "qty": 4  }
+      ]
+    },
+    "cooking_table": {
+      "name": "Cooking Table",
+      "is_built": false,
+      "location": "Sweet home",
+      "build_cost": []
+    }
+  }
+}

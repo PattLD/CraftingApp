@@ -1,0 +1,72 @@
+{
+    "items": {
+        "flitch": {
+            "name": "Flitch",
+            "is_raw": false
+        },
+        "piece_of_stone": {
+            "name": "Piece of Stone",
+            "is_raw": false
+        },
+        "simple_iron_part": {
+            "name": "Simple Iron Part",
+            "is_raw": false
+        },
+        "complex_iron_part": {
+            "name": "Complex Iron Part",
+            "is_raw": false
+        },
+        "iron_ingot": {
+            "name": "Iron Ingot",
+            "is_raw": false
+        },
+        "wooden_plank": {
+            "name": "Wooden Plank",
+            "is_raw": false
+        },
+        "wood_billet": {
+            "name": "Wood Billet",
+            "is_raw": false
+        },
+        "nails": {
+            "name": "Nails",
+            "is_raw": false
+        },
+        "log": {
+            "name": "Log",
+            "is_raw": true
+        },
+        "stone_block": {
+            "name": "Stone Block",
+            "is_raw": true
+        },
+        "iron_ore": {
+            "name": "Iron Ore",
+            "is_raw": true
+        },
+        "metal_scrap": {
+            "name": "Metal Scrap",
+            "is_raw": true
+        },
+        "wooden_stick": {
+            "name": "Wooden Stick",
+            "is_raw": true
+        },
+        "steel_ingot": {
+            "name": "Steel Ingot",
+            "is_raw": null
+        },
+        "bloody_nail": {
+            "name": "Bloody Nail",
+            "is_raw": null
+        },
+        "river_sand": {
+            "name": "River Sand",
+            "is_raw": null
+        },
+        "water": {
+            "name": "Water",
+            "is_raw": null
+        }
+    }
+}

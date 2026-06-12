@@ -1,0 +1,196 @@
+{
+  "recipes": [
+    {
+      "id": "flitch_sawhorse",
+      "output_item": "flitch",
+      "output_qty": 6,
+      "stations": ["sawhorse"],
+      "ingredients": [
+        {
+          "item_id": "log",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "flitch_circular_saw",
+      "output_item": "flitch",
+      "output_qty": 7,
+      "stations": ["circular_saw"],
+      "ingredients": [
+        {
+          "item_id": "log",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "piece_of_stone_sc1",
+      "output_item": "piece_of_stone",
+      "output_qty": 6,
+      "stations": ["stone_cutter_1", "stone_cutter_2"],
+      "ingredients": [
+        {
+          "item_id": "stone_block",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "simple_iron_part_wooden_anvil",
+      "output_item": "simple_iron_part",
+      "output_qty": 4,
+      "stations": ["wooden_anvil", "anvil"],
+      "ingredients": [
+        {
+          "item_id": "iron_ingot",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "simple_iron_part_anvil2",
+      "output_item": "simple_iron_part",
+      "output_qty": 5,
+      "stations": ["anvil_2"],
+      "ingredients": [
+        {
+          "item_id": "iron_ingot",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "complex_iron_part",
+      "output_item": "complex_iron_part",
+      "output_qty": 2,
+      "stations": ["anvil", "anvil_2"],
+      "ingredients": [
+        {
+          "item_id": "simple_iron_part",
+          "qty": 1
+        },
+        {
+          "item_id": "iron_ingot",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "iron_ingot_ore",
+      "output_item": "iron_ingot",
+      "output_qty": 1,
+      "stations": ["furnace"],
+      "ingredients": [
+        {
+          "item_id": "iron_ore",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "iron_ingot_scrap",
+      "output_item": "iron_ingot",
+      "output_qty": 1,
+      "stations": ["furnace"],
+      "ingredients": [
+        {
+          "item_id": "metal_scrap",
+          "qty": 10
+        }
+      ]
+    },
+    {
+      "id": "wood_billet_sawhorse",
+      "output_item": "wood_billet",
+      "output_qty": 4,
+      "stations": ["sawhorse"],
+      "ingredients": [
+        {
+          "item_id": "log",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "wood_billet_circular_saw",
+      "output_item": "wood_billet",
+      "output_qty": 5,
+      "stations": ["circular_saw"],
+      "ingredients": [
+        {
+          "item_id": "log",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "wooden_plank_carpenter",
+      "output_item": "wooden_plank",
+      "output_qty": 1,
+      "stations": ["carpenter_workbench"],
+      "ingredients": [
+        {
+          "item_id": "flitch",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "wooden_plank_circular_saw",
+      "output_item": "wooden_plank",
+      "output_qty": 3,
+      "stations": ["circular_saw"],
+      "ingredients": [
+        {
+          "item_id": "log",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "nails_wooden_anvil",
+      "output_item": "nails",
+      "output_qty": 8,
+      "stations": ["wooden_anvil", "anvil"],
+      "ingredients": [
+        {
+          "item_id": "iron_ingot",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "nails_anvil2",
+      "output_item": "nails",
+      "output_qty": 9,
+      "stations": ["anvil_2"],
+      "ingredients": [
+        {
+          "item_id": "iron_ingot",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "nails_cooking_table",
+      "output_item": "nails",
+      "output_qty": 1,
+      "stations": ["cooking_table"],
+      "ingredients": [
+        {
+          "item_id": "bloody_nail",
+          "qty": 1
+        },
+        {
+          "item_id": "water",
+          "qty": 1
+        },
+        {
+          "item_id": "river_sand",
+          "qty": 1
+        }
+      ]
+    }
+  ]
+}
